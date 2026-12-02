@@ -1,0 +1,7 @@
+Stage,Seconds per run (500 windows)
+simulate_s,0.986 ± 0.046
+spectral_features_s,1.826 ± 0.044
+cusum_ph_s,0.401 ± 0.058
+lad_s,1.390 ± 0.042
+structural_s,0.304 ± 0.026
+localize_rank_per_window_s,0.014 ± 0.001

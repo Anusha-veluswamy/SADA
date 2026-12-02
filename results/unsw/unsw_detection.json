@@ -1,0 +1,178 @@
+{
+ "dataset": {
+  "flows": 698143,
+  "hosts": 42,
+  "windows": 463,
+  "empty_windows_dropped": 13,
+  "attack_windows": 118,
+  "calibration_windows": 150,
+  "test_windows": 313,
+  "test_normal_windows": 195
+ },
+ "detection": {
+  "Spectral channel (CUSUM/PH)": {
+   "recall": 0.975,
+   "false_alarms": 16,
+   "normal_windows": 195,
+   "false_alarm_rate": 0.082,
+   "precision": 0.878,
+   "fa_per_hour": 4.92,
+   "recall_by_category": {
+    "Analysis": 1.0,
+    "Backdoors": 0.978,
+    "DoS": 0.974,
+    "Exploits": 0.974,
+    "Fuzzers": 0.97,
+    "Generic": 0.974,
+    "Reconnaissance": 0.974,
+    "Shellcode": 0.979,
+    "Worms": 1.0
+   }
+  },
+  "Structural channel": {
+   "recall": 1.0,
+   "false_alarms": 5,
+   "normal_windows": 195,
+   "false_alarm_rate": 0.026,
+   "precision": 0.959,
+   "fa_per_hour": 1.54,
+   "recall_by_category": {
+    "Analysis": 1.0,
+    "Backdoors": 1.0,
+    "DoS": 1.0,
+    "Exploits": 1.0,
+    "Fuzzers": 1.0,
+    "Generic": 1.0,
+    "Reconnaissance": 1.0,
+    "Shellcode": 1.0,
+    "Worms": 1.0
+   }
+  },
+  "SADA (both channels)": {
+   "recall": 1.0,
+   "false_alarms": 16,
+   "normal_windows": 195,
+   "false_alarm_rate": 0.082,
+   "precision": 0.881,
+   "fa_per_hour": 4.92,
+   "recall_by_category": {
+    "Analysis": 1.0,
+    "Backdoors": 1.0,
+    "DoS": 1.0,
+    "Exploits": 1.0,
+    "Fuzzers": 1.0,
+    "Generic": 1.0,
+    "Reconnaissance": 1.0,
+    "Shellcode": 1.0,
+    "Worms": 1.0
+   }
+  },
+  "Threshold ||dL||_F": {
+   "recall": 0.042,
+   "false_alarms": 16,
+   "normal_windows": 195,
+   "false_alarm_rate": 0.082,
+   "precision": 0.238,
+   "fa_per_hour": 4.92,
+   "recall_by_category": {
+    "Analysis": 0.0,
+    "Backdoors": 0.022,
+    "DoS": 0.043,
+    "Exploits": 0.043,
+    "Fuzzers": 0.05,
+    "Generic": 0.043,
+    "Reconnaissance": 0.043,
+    "Shellcode": 0.042,
+    "Worms": 0.043
+   },
+   "auc": 0.573
+  },
+  "Threshold ||dA||_F": {
+   "recall": 0.051,
+   "false_alarms": 15,
+   "normal_windows": 195,
+   "false_alarm_rate": 0.077,
+   "precision": 0.286,
+   "fa_per_hour": 4.62,
+   "recall_by_category": {
+    "Analysis": 0.0,
+    "Backdoors": 0.022,
+    "DoS": 0.051,
+    "Exploits": 0.051,
+    "Fuzzers": 0.059,
+    "Generic": 0.051,
+    "Reconnaissance": 0.051,
+    "Shellcode": 0.052,
+    "Worms": 0.043
+   },
+   "auc": 0.549
+  },
+  "Threshold total volume": {
+   "recall": 0.017,
+   "false_alarms": 15,
+   "normal_windows": 195,
+   "false_alarm_rate": 0.077,
+   "precision": 0.118,
+   "fa_per_hour": 4.62,
+   "recall_by_category": {
+    "Analysis": 0.0,
+    "Backdoors": 0.0,
+    "DoS": 0.017,
+    "Exploits": 0.017,
+    "Fuzzers": 0.02,
+    "Generic": 0.017,
+    "Reconnaissance": 0.017,
+    "Shellcode": 0.021,
+    "Worms": 0.043
+   },
+   "auc": 0.587
+  },
+  "LAD baseline (mu+3sigma)": {
+   "recall": 0.008,
+   "false_alarms": 1,
+   "normal_windows": 195,
+   "false_alarm_rate": 0.005,
+   "precision": 0.5,
+   "fa_per_hour": 0.31,
+   "recall_by_category": {
+    "Analysis": 0.0,
+    "Backdoors": 0.0,
+    "DoS": 0.009,
+    "Exploits": 0.009,
+    "Fuzzers": 0.0,
+    "Generic": 0.009,
+    "Reconnaissance": 0.009,
+    "Shellcode": 0.0,
+    "Worms": 0.0
+   },
+   "auc": 0.421
+  },
+  "Zero-eigenvalue multiplicity changed": {
+   "recall": 0.975,
+   "false_alarms": 1,
+   "normal_windows": 195,
+   "false_alarm_rate": 0.005,
+   "precision": 0.991,
+   "fa_per_hour": 0.31,
+   "recall_by_category": {
+    "Analysis": 1.0,
+    "Backdoors": 0.978,
+    "DoS": 0.974,
+    "Exploits": 0.974,
+    "Fuzzers": 0.97,
+    "Generic": 0.974,
+    "Reconnaissance": 0.974,
+    "Shellcode": 0.979,
+    "Worms": 1.0
+   }
+  },
+  "_feature_auc": {
+   "fiedler_eigenvalue": 0.5,
+   "eigengap": 0.5,
+   "fiedler_drift": 0.638,
+   "laplacian_change_norm": 0.525,
+   "fiedler_sign_flips": 0.878,
+   "zero_eigenvalue_multiplicity": 0.987
+  }
+ }
+}

@@ -1,0 +1,211 @@
+end_factor,seed,channel,recall,false_alarms
+0.8,11,structural,1.0,0
+0.8,11,spectral,0.5,4
+0.8,11,sada,1.0,4
+0.8,11,spectral (adaptive a=0.02),0.5,0
+0.8,11,sada (adaptive a=0.02),1.0,0
+0.8,11,spectral (adaptive a=0.05),0.5,0
+0.8,11,sada (adaptive a=0.05),1.0,0
+0.8,12,structural,0.75,1
+0.8,12,spectral,0.5,0
+0.8,12,sada,1.0,1
+0.8,12,spectral (adaptive a=0.02),0.5,0
+0.8,12,sada (adaptive a=0.02),1.0,1
+0.8,12,spectral (adaptive a=0.05),0.5,0
+0.8,12,sada (adaptive a=0.05),1.0,1
+0.8,13,structural,0.75,0
+0.8,13,spectral,0.5,2
+0.8,13,sada,1.0,2
+0.8,13,spectral (adaptive a=0.02),0.5,0
+0.8,13,sada (adaptive a=0.02),1.0,0
+0.8,13,spectral (adaptive a=0.05),0.5,0
+0.8,13,sada (adaptive a=0.05),1.0,0
+0.8,14,structural,0.76,0
+0.8,14,spectral,0.5,3
+0.8,14,sada,1.0,3
+0.8,14,spectral (adaptive a=0.02),0.5,0
+0.8,14,sada (adaptive a=0.02),1.0,0
+0.8,14,spectral (adaptive a=0.05),0.5,0
+0.8,14,sada (adaptive a=0.05),1.0,0
+0.8,15,structural,0.78,0
+0.8,15,spectral,0.5,1
+0.8,15,sada,1.0,1
+0.8,15,spectral (adaptive a=0.02),0.5,0
+0.8,15,sada (adaptive a=0.02),1.0,0
+0.8,15,spectral (adaptive a=0.05),0.5,0
+0.8,15,sada (adaptive a=0.05),1.0,0
+0.8,16,structural,0.64,0
+0.8,16,spectral,0.5,2
+0.8,16,sada,1.0,2
+0.8,16,spectral (adaptive a=0.02),0.5,0
+0.8,16,sada (adaptive a=0.02),1.0,0
+0.8,16,spectral (adaptive a=0.05),0.5,0
+0.8,16,sada (adaptive a=0.05),1.0,0
+0.8,17,structural,0.82,0
+0.8,17,spectral,0.5,0
+0.8,17,sada,1.0,0
+0.8,17,spectral (adaptive a=0.02),0.5,0
+0.8,17,sada (adaptive a=0.02),1.0,0
+0.8,17,spectral (adaptive a=0.05),0.5,0
+0.8,17,sada (adaptive a=0.05),1.0,0
+0.8,18,structural,1.0,0
+0.8,18,spectral,0.5,0
+0.8,18,sada,1.0,0
+0.8,18,spectral (adaptive a=0.02),0.5,0
+0.8,18,sada (adaptive a=0.02),1.0,0
+0.8,18,spectral (adaptive a=0.05),0.5,0
+0.8,18,sada (adaptive a=0.05),1.0,0
+0.8,19,structural,0.75,0
+0.8,19,spectral,0.51,1
+0.8,19,sada,1.0,1
+0.8,19,spectral (adaptive a=0.02),0.5,0
+0.8,19,sada (adaptive a=0.02),1.0,0
+0.8,19,spectral (adaptive a=0.05),0.5,0
+0.8,19,sada (adaptive a=0.05),1.0,0
+0.8,20,structural,0.79,1
+0.8,20,spectral,0.5,0
+0.8,20,sada,1.0,1
+0.8,20,spectral (adaptive a=0.02),0.5,0
+0.8,20,sada (adaptive a=0.02),1.0,1
+0.8,20,spectral (adaptive a=0.05),0.5,0
+0.8,20,sada (adaptive a=0.05),1.0,1
+1.0,11,structural,1.0,0
+1.0,11,spectral,0.5,0
+1.0,11,sada,1.0,0
+1.0,11,spectral (adaptive a=0.02),0.5,0
+1.0,11,sada (adaptive a=0.02),1.0,0
+1.0,11,spectral (adaptive a=0.05),0.5,0
+1.0,11,sada (adaptive a=0.05),1.0,0
+1.0,12,structural,0.75,1
+1.0,12,spectral,0.5,0
+1.0,12,sada,1.0,1
+1.0,12,spectral (adaptive a=0.02),0.5,0
+1.0,12,sada (adaptive a=0.02),1.0,1
+1.0,12,spectral (adaptive a=0.05),0.5,0
+1.0,12,sada (adaptive a=0.05),1.0,1
+1.0,13,structural,0.75,0
+1.0,13,spectral,0.5,0
+1.0,13,sada,1.0,0
+1.0,13,spectral (adaptive a=0.02),0.5,0
+1.0,13,sada (adaptive a=0.02),1.0,0
+1.0,13,spectral (adaptive a=0.05),0.5,0
+1.0,13,sada (adaptive a=0.05),1.0,0
+1.0,14,structural,0.76,0
+1.0,14,spectral,0.5,0
+1.0,14,sada,1.0,0
+1.0,14,spectral (adaptive a=0.02),0.5,0
+1.0,14,sada (adaptive a=0.02),1.0,0
+1.0,14,spectral (adaptive a=0.05),0.5,0
+1.0,14,sada (adaptive a=0.05),1.0,0
+1.0,15,structural,0.78,0
+1.0,15,spectral,0.5,0
+1.0,15,sada,1.0,0
+1.0,15,spectral (adaptive a=0.02),0.5,0
+1.0,15,sada (adaptive a=0.02),1.0,0
+1.0,15,spectral (adaptive a=0.05),0.5,0
+1.0,15,sada (adaptive a=0.05),1.0,0
+1.0,16,structural,0.64,0
+1.0,16,spectral,0.5,0
+1.0,16,sada,1.0,0
+1.0,16,spectral (adaptive a=0.02),0.5,0
+1.0,16,sada (adaptive a=0.02),1.0,0
+1.0,16,spectral (adaptive a=0.05),0.5,0
+1.0,16,sada (adaptive a=0.05),1.0,0
+1.0,17,structural,0.82,0
+1.0,17,spectral,0.5,0
+1.0,17,sada,1.0,0
+1.0,17,spectral (adaptive a=0.02),0.5,0
+1.0,17,sada (adaptive a=0.02),1.0,0
+1.0,17,spectral (adaptive a=0.05),0.5,0
+1.0,17,sada (adaptive a=0.05),1.0,0
+1.0,18,structural,1.0,1
+1.0,18,spectral,0.5,0
+1.0,18,sada,1.0,1
+1.0,18,spectral (adaptive a=0.02),0.5,0
+1.0,18,sada (adaptive a=0.02),1.0,1
+1.0,18,spectral (adaptive a=0.05),0.5,0
+1.0,18,sada (adaptive a=0.05),1.0,1
+1.0,19,structural,0.75,0
+1.0,19,spectral,0.5,0
+1.0,19,sada,1.0,0
+1.0,19,spectral (adaptive a=0.02),0.5,0
+1.0,19,sada (adaptive a=0.02),1.0,0
+1.0,19,spectral (adaptive a=0.05),0.5,0
+1.0,19,sada (adaptive a=0.05),1.0,0
+1.0,20,structural,0.79,1
+1.0,20,spectral,0.5,0
+1.0,20,sada,1.0,1
+1.0,20,spectral (adaptive a=0.02),0.5,0
+1.0,20,sada (adaptive a=0.02),1.0,1
+1.0,20,spectral (adaptive a=0.05),0.5,0
+1.0,20,sada (adaptive a=0.05),1.0,1
+1.2,11,structural,1.0,0
+1.2,11,spectral,0.78,131
+1.2,11,sada,1.0,131
+1.2,11,spectral (adaptive a=0.02),0.54,67
+1.2,11,sada (adaptive a=0.02),1.0,67
+1.2,11,spectral (adaptive a=0.05),0.5,15
+1.2,11,sada (adaptive a=0.05),1.0,15
+1.2,12,structural,0.75,1
+1.2,12,spectral,0.72,134
+1.2,12,sada,1.0,135
+1.2,12,spectral (adaptive a=0.02),0.63,129
+1.2,12,sada (adaptive a=0.02),1.0,130
+1.2,12,spectral (adaptive a=0.05),0.5,0
+1.2,12,sada (adaptive a=0.05),1.0,1
+1.2,13,structural,0.75,0
+1.2,13,spectral,0.7,121
+1.2,13,sada,1.0,121
+1.2,13,spectral (adaptive a=0.02),0.56,90
+1.2,13,sada (adaptive a=0.02),1.0,90
+1.2,13,spectral (adaptive a=0.05),0.51,58
+1.2,13,sada (adaptive a=0.05),1.0,58
+1.2,14,structural,0.76,0
+1.2,14,spectral,0.74,128
+1.2,14,sada,1.0,128
+1.2,14,spectral (adaptive a=0.02),0.51,59
+1.2,14,sada (adaptive a=0.02),1.0,59
+1.2,14,spectral (adaptive a=0.05),0.51,60
+1.2,14,sada (adaptive a=0.05),1.0,60
+1.2,15,structural,0.78,0
+1.2,15,spectral,0.73,125
+1.2,15,sada,1.0,125
+1.2,15,spectral (adaptive a=0.02),0.53,84
+1.2,15,sada (adaptive a=0.02),1.0,84
+1.2,15,spectral (adaptive a=0.05),0.53,87
+1.2,15,sada (adaptive a=0.05),1.0,87
+1.2,16,structural,0.64,0
+1.2,16,spectral,0.65,124
+1.2,16,sada,1.0,124
+1.2,16,spectral (adaptive a=0.02),0.6,117
+1.2,16,sada (adaptive a=0.02),1.0,117
+1.2,16,spectral (adaptive a=0.05),0.57,110
+1.2,16,sada (adaptive a=0.05),1.0,110
+1.2,17,structural,0.82,1
+1.2,17,spectral,0.71,137
+1.2,17,sada,1.0,137
+1.2,17,spectral (adaptive a=0.02),0.56,100
+1.2,17,sada (adaptive a=0.02),1.0,100
+1.2,17,spectral (adaptive a=0.05),0.5,40
+1.2,17,sada (adaptive a=0.05),1.0,41
+1.2,18,structural,1.0,1
+1.2,18,spectral,0.7,123
+1.2,18,sada,1.0,123
+1.2,18,spectral (adaptive a=0.02),0.53,64
+1.2,18,sada (adaptive a=0.02),1.0,64
+1.2,18,spectral (adaptive a=0.05),0.53,74
+1.2,18,sada (adaptive a=0.05),1.0,74
+1.2,19,structural,0.75,0
+1.2,19,spectral,0.68,128
+1.2,19,sada,1.0,128
+1.2,19,spectral (adaptive a=0.02),0.64,111
+1.2,19,sada (adaptive a=0.02),1.0,111
+1.2,19,spectral (adaptive a=0.05),0.5,9
+1.2,19,sada (adaptive a=0.05),1.0,9
+1.2,20,structural,0.79,1
+1.2,20,spectral,0.65,118
+1.2,20,sada,1.0,119
+1.2,20,spectral (adaptive a=0.02),0.51,72
+1.2,20,sada (adaptive a=0.02),1.0,73
+1.2,20,spectral (adaptive a=0.05),0.51,67
+1.2,20,sada (adaptive a=0.05),1.0,68

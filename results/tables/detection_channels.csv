@@ -1,0 +1,8 @@
+Detector,Recall,False alarms / run (250 normal),False alarms / hour,Mean onset delay (windows),New onsets detected (of 4),Recall DDoS,Recall Botnet C2,Recall MITM,Recall Port Scan
+Spectral channel (CUSUM ∨ PH),0.500 ± 0.000,0.00 ± 0.00,0.00 ± 0.00,0.00 ± 0.00,2.00 ± 0.00,1.00 ± 0.00,0.00 ± 0.00,1.00 ± 0.00,0.00 ± 0.00
+Structural channel,0.804 ± 0.113,0.30 ± 0.48,0.07 ± 0.12,0.55 ± 0.86,1.50 ± 0.71,0.32 ± 0.40,1.00 ± 0.00,0.90 ± 0.32,1.00 ± 0.00
+SADA (both channels),1.000 ± 0.000,0.30 ± 0.48,0.07 ± 0.12,0.00 ± 0.00,1.00 ± 0.00,1.00 ± 0.00,1.00 ± 0.00,1.00 ± 0.00,1.00 ± 0.00
+LAD baseline (μ+3σ),0.310 ± 0.032,5.30 ± 2.95,1.27 ± 0.71,0.35 ± 0.39,3.80 ± 0.42,0.21 ± 0.05,0.15 ± 0.05,0.46 ± 0.08,0.42 ± 0.04
+Ablation: spectral channel on all six features,0.507 ± 0.007,3.80 ± 2.74,0.91 ± 0.66,2.29 ± 2.80,2.60 ± 0.52,1.00 ± 0.00,0.01 ± 0.02,1.00 ± 0.00,0.02 ± 0.02
+"Ablation: spectral channel on f1,f2,f3,f5 only",0.018 ± 0.015,3.80 ± 2.74,0.91 ± 0.66,nan ± nan,1.60 ± 1.17,0.02 ± 0.03,0.01 ± 0.02,0.02 ± 0.02,0.02 ± 0.02
+Ablation: SADA with all six features,1.000 ± 0.000,4.10 ± 2.85,0.98 ± 0.68,0.00 ± 0.00,1.00 ± 0.00,1.00 ± 0.00,1.00 ± 0.00,1.00 ± 0.00,1.00 ± 0.00

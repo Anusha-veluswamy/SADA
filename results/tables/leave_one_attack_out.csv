@@ -1,0 +1,13 @@
+Held-out attack,Features,Recall on unseen attack,FP / run
+DDoS,Spectral (6),1.00 ± 0.00,28.20 ± 6.18
+DDoS,"Non-spectral (volume, max Δdegree, ‖ΔA‖_F)",1.00 ± 0.00,43.20 ± 6.60
+DDoS,Spectral + non-spectral (9),1.00 ± 0.00,37.90 ± 7.25
+Botnet C2,Spectral (6),0.00 ± 0.00,0.00 ± 0.00
+Botnet C2,"Non-spectral (volume, max Δdegree, ‖ΔA‖_F)",0.06 ± 0.07,0.80 ± 0.79
+Botnet C2,Spectral + non-spectral (9),0.02 ± 0.02,0.00 ± 0.00
+MITM,Spectral (6),1.00 ± 0.00,27.90 ± 5.84
+MITM,"Non-spectral (volume, max Δdegree, ‖ΔA‖_F)",0.65 ± 0.13,29.60 ± 4.67
+MITM,Spectral + non-spectral (9),0.78 ± 0.10,30.50 ± 5.44
+Port Scan,Spectral (6),0.04 ± 0.04,12.00 ± 3.86
+Port Scan,"Non-spectral (volume, max Δdegree, ‖ΔA‖_F)",0.10 ± 0.08,13.60 ± 5.06
+Port Scan,Spectral + non-spectral (9),0.11 ± 0.07,15.80 ± 5.18

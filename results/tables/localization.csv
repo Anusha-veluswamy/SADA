@@ -1,0 +1,9 @@
+Localizer,Attack,Windows,Community size,Injected nodes,Node precision,Node recall,Key node in community,Top betweenness = key,Top PageRank = key,Key in consensus M,κ_max (median),Modularity Q
+Structural residual,DDoS,500,28.5,31.0,0.366,0.407,0.40,0.40,0.40,0.40,2,0.247
+Structural residual,Botnet C2,500,14.3,11.0,0.777,1.000,1.00,1.00,1.00,1.00,10,0.000
+Structural residual,MITM,500,83.4,112.4,0.908,0.709,0.88,0.88,0.88,0.88,1,0.052
+Structural residual,Port Scan,500,29.6,61.0,0.873,0.423,1.00,1.00,1.00,1.00,1,0.000
+Fiedler + Louvain,DDoS,500,24.5,31.0,0.045,0.042,0.03,0.03,0.03,0.03,2,0.402
+Fiedler + Louvain,Botnet C2,500,23.0,11.0,0.033,0.054,0.05,0.05,0.05,0.05,2,0.408
+Fiedler + Louvain,MITM,500,24.1,112.4,0.496,0.114,0.12,0.12,0.12,0.12,2,0.392
+Fiedler + Louvain,Port Scan,500,23.4,61.0,0.299,0.115,0.11,0.00,0.00,0.00,2,0.396

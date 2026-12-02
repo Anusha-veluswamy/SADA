@@ -1,0 +1,121 @@
+attack,seed,channel,detected,recall,onset_delay,clear_after_windows,false_alarms_outside
+DDoS,11,structural,True,1.0,0.0,0,0
+DDoS,11,spectral,True,1.0,0.0,0,0
+DDoS,11,sada,True,1.0,0.0,0,0
+DDoS,12,structural,False,0.0,,0,2
+DDoS,12,spectral,True,1.0,0.0,0,0
+DDoS,12,sada,True,1.0,0.0,0,2
+DDoS,13,structural,False,0.0,,0,0
+DDoS,13,spectral,True,1.0,0.0,0,0
+DDoS,13,sada,True,1.0,0.0,0,0
+DDoS,14,structural,True,0.04,5.0,0,1
+DDoS,14,spectral,True,1.0,0.0,0,0
+DDoS,14,sada,True,1.0,0.0,0,1
+DDoS,15,structural,True,0.12,10.0,0,0
+DDoS,15,spectral,True,1.0,0.0,0,0
+DDoS,15,sada,True,1.0,0.0,0,0
+DDoS,16,structural,True,0.56,0.0,0,0
+DDoS,16,spectral,True,1.0,0.0,0,0
+DDoS,16,sada,True,1.0,0.0,0,0
+DDoS,17,structural,True,0.28,5.0,0,1
+DDoS,17,spectral,True,1.0,0.0,0,0
+DDoS,17,sada,True,1.0,0.0,0,1
+DDoS,18,structural,True,1.0,0.0,0,0
+DDoS,18,spectral,True,1.0,0.0,0,0
+DDoS,18,sada,True,1.0,0.0,0,0
+DDoS,19,structural,False,0.0,,0,0
+DDoS,19,spectral,True,1.0,0.0,0,0
+DDoS,19,sada,True,1.0,0.0,0,0
+DDoS,20,structural,True,0.16,2.0,0,1
+DDoS,20,spectral,True,1.0,0.0,0,0
+DDoS,20,sada,True,1.0,0.0,0,1
+Botnet C2,11,structural,True,1.0,0.0,0,0
+Botnet C2,11,spectral,False,0.0,,0,0
+Botnet C2,11,sada,True,1.0,0.0,0,0
+Botnet C2,12,structural,True,1.0,0.0,0,1
+Botnet C2,12,spectral,False,0.0,,0,0
+Botnet C2,12,sada,True,1.0,0.0,0,1
+Botnet C2,13,structural,True,1.0,0.0,0,0
+Botnet C2,13,spectral,False,0.0,,0,0
+Botnet C2,13,sada,True,1.0,0.0,0,0
+Botnet C2,14,structural,True,1.0,0.0,0,0
+Botnet C2,14,spectral,False,0.0,,0,0
+Botnet C2,14,sada,True,1.0,0.0,0,0
+Botnet C2,15,structural,True,1.0,0.0,0,0
+Botnet C2,15,spectral,False,0.0,,0,0
+Botnet C2,15,sada,True,1.0,0.0,0,0
+Botnet C2,16,structural,True,1.0,0.0,0,0
+Botnet C2,16,spectral,False,0.0,,0,0
+Botnet C2,16,sada,True,1.0,0.0,0,0
+Botnet C2,17,structural,True,1.0,0.0,0,0
+Botnet C2,17,spectral,False,0.0,,0,0
+Botnet C2,17,sada,True,1.0,0.0,0,0
+Botnet C2,18,structural,True,1.0,0.0,0,1
+Botnet C2,18,spectral,False,0.0,,0,0
+Botnet C2,18,sada,True,1.0,0.0,0,1
+Botnet C2,19,structural,True,1.0,0.0,0,0
+Botnet C2,19,spectral,False,0.0,,0,0
+Botnet C2,19,sada,True,1.0,0.0,0,0
+Botnet C2,20,structural,True,1.0,0.0,0,1
+Botnet C2,20,spectral,False,0.0,,0,0
+Botnet C2,20,sada,True,1.0,0.0,0,1
+MITM,11,structural,True,1.0,0.0,0,0
+MITM,11,spectral,True,1.0,0.0,0,0
+MITM,11,sada,True,1.0,0.0,0,0
+MITM,12,structural,True,1.0,0.0,0,1
+MITM,12,spectral,True,1.0,0.0,0,0
+MITM,12,sada,True,1.0,0.0,0,1
+MITM,13,structural,True,1.0,0.0,0,0
+MITM,13,spectral,True,1.0,0.0,0,0
+MITM,13,sada,True,1.0,0.0,0,0
+MITM,14,structural,True,1.0,0.0,0,0
+MITM,14,spectral,True,1.0,0.0,0,0
+MITM,14,sada,True,1.0,0.0,0,0
+MITM,15,structural,True,1.0,0.0,0,0
+MITM,15,spectral,True,1.0,0.0,0,0
+MITM,15,sada,True,1.0,0.0,0,0
+MITM,16,structural,False,0.0,,0,0
+MITM,16,spectral,True,1.0,0.0,0,0
+MITM,16,sada,True,1.0,0.0,0,0
+MITM,17,structural,True,1.0,0.0,0,0
+MITM,17,spectral,True,1.0,0.0,0,0
+MITM,17,sada,True,1.0,0.0,0,0
+MITM,18,structural,True,1.0,0.0,0,0
+MITM,18,spectral,True,1.0,0.0,0,0
+MITM,18,sada,True,1.0,0.0,0,0
+MITM,19,structural,True,0.92,0.0,0,0
+MITM,19,spectral,True,1.0,0.0,0,0
+MITM,19,sada,True,1.0,0.0,0,0
+MITM,20,structural,True,1.0,0.0,0,1
+MITM,20,spectral,True,1.0,0.0,0,0
+MITM,20,sada,True,1.0,0.0,0,1
+Port Scan,11,structural,True,1.0,0.0,0,0
+Port Scan,11,spectral,False,0.0,,0,0
+Port Scan,11,sada,True,1.0,0.0,0,0
+Port Scan,12,structural,True,1.0,0.0,0,1
+Port Scan,12,spectral,False,0.0,,0,0
+Port Scan,12,sada,True,1.0,0.0,0,1
+Port Scan,13,structural,True,1.0,0.0,0,0
+Port Scan,13,spectral,False,0.0,,0,0
+Port Scan,13,sada,True,1.0,0.0,0,0
+Port Scan,14,structural,True,1.0,0.0,0,1
+Port Scan,14,spectral,True,0.04,11.0,0,0
+Port Scan,14,sada,True,1.0,0.0,0,1
+Port Scan,15,structural,True,1.0,0.0,0,0
+Port Scan,15,spectral,False,0.0,,0,0
+Port Scan,15,sada,True,1.0,0.0,0,0
+Port Scan,16,structural,True,1.0,0.0,0,1
+Port Scan,16,spectral,False,0.0,,0,0
+Port Scan,16,sada,True,1.0,0.0,0,1
+Port Scan,17,structural,True,1.0,0.0,0,0
+Port Scan,17,spectral,False,0.0,,0,0
+Port Scan,17,sada,True,1.0,0.0,0,0
+Port Scan,18,structural,True,1.0,0.0,0,1
+Port Scan,18,spectral,False,0.0,,0,0
+Port Scan,18,sada,True,1.0,0.0,0,1
+Port Scan,19,structural,True,1.0,0.0,0,1
+Port Scan,19,spectral,False,0.0,,0,0
+Port Scan,19,sada,True,1.0,0.0,0,1
+Port Scan,20,structural,True,1.0,0.0,0,3
+Port Scan,20,spectral,False,0.0,,0,0
+Port Scan,20,sada,True,1.0,0.0,0,3

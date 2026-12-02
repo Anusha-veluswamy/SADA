@@ -1,0 +1,8 @@
+Phase,fiedler_eigenvalue,eigengap,fiedler_drift,laplacian_change_norm,fiedler_sign_flips,zero_eigenvalue_multiplicity
+Baseline,99.43,40.93,0.971,1.335e+04,169,1
+Pre-attack,99.91,39.9,0.9735,1.345e+04,168.8,1
+Recovery,100.9,41.14,0.9778,1.342e+04,169.9,1
+DDoS,110.1,44.89,0.9687,2.377e+04,170.1,1
+Botnet C2,105,44.07,0.9798,1.377e+04,164.2,1
+MITM,92.19,34.82,0.9768,3.274e+04,171.7,1
+Port Scan,103.6,43.34,0.9788,1.351e+04,170.3,1

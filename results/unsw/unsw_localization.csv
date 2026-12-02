@@ -1,0 +1,3 @@
+localizer,precision,recall,key_in_community,top_betweenness_is_attacker,top_pagerank_is_attacker,community_size
+Fiedler + Louvain,0.714,0.708,0.72,0.568,0.669,11.246
+Structural residual,0.992,0.844,0.966,0.788,0.873,11.788

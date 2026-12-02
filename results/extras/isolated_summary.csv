@@ -1,0 +1,13 @@
+channel,attack,runs,onset_detected,recall,onset_delay,onset_delay_max,clear_after,false_alarms
+sada,Botnet C2,10,1.0,1.0,0.0,0.0,0.0,0.3
+sada,DDoS,10,1.0,1.0,0.0,0.0,0.0,0.5
+sada,MITM,10,1.0,1.0,0.0,0.0,0.0,0.2
+sada,Port Scan,10,1.0,1.0,0.0,0.0,0.0,0.8
+spectral,Botnet C2,10,0.0,0.0,,,0.0,0.0
+spectral,DDoS,10,1.0,1.0,0.0,0.0,0.0,0.0
+spectral,MITM,10,1.0,1.0,0.0,0.0,0.0,0.0
+spectral,Port Scan,10,0.1,0.0,11.0,11.0,0.0,0.0
+structural,Botnet C2,10,1.0,1.0,0.0,0.0,0.0,0.3
+structural,DDoS,10,0.7,0.32,3.14,10.0,0.0,0.5
+structural,MITM,10,0.9,0.89,0.0,0.0,0.0,0.2
+structural,Port Scan,10,1.0,1.0,0.0,0.0,0.0,0.8

@@ -1,0 +1,22 @@
+channel,end_factor,recall,recall_sd,false_alarms,false_alarms_sd
+sada,0.8,1.0,0.0,1.5,1.269
+sada,1.0,1.0,0.0,0.3,0.483
+sada,1.2,1.0,0.0,127.1,5.877
+sada (adaptive a=0.02),0.8,1.0,0.0,0.2,0.422
+sada (adaptive a=0.02),1.0,1.0,0.0,0.3,0.483
+sada (adaptive a=0.02),1.2,1.0,0.0,89.5,24.401
+sada (adaptive a=0.05),0.8,1.0,0.0,0.2,0.422
+sada (adaptive a=0.05),1.0,1.0,0.0,0.3,0.483
+sada (adaptive a=0.05),1.2,1.0,0.0,52.3,35.54
+spectral,0.8,0.501,0.003,1.3,1.418
+spectral,1.0,0.5,0.0,0.0,0.0
+spectral,1.2,0.706,0.04,126.9,5.896
+spectral (adaptive a=0.02),0.8,0.5,0.0,0.0,0.0
+spectral (adaptive a=0.02),1.0,0.5,0.0,0.0,0.0
+spectral (adaptive a=0.02),1.2,0.561,0.047,89.3,24.295
+spectral (adaptive a=0.05),0.8,0.5,0.0,0.0,0.0
+spectral (adaptive a=0.05),1.0,0.5,0.0,0.0,0.0
+spectral (adaptive a=0.05),1.2,0.516,0.022,52.0,35.69
+structural,0.8,0.804,0.113,0.2,0.422
+structural,1.0,0.804,0.113,0.3,0.483
+structural,1.2,0.804,0.113,0.4,0.516
