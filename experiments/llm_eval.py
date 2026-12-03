@@ -71,7 +71,9 @@ def template_report(phi: dict) -> str:
         else "new or excess communication structure"
     return "\n".join([
         f"1. ANOMALY SUMMARY: Window {phi['window']} was flagged by {phi['detection_method']} ({kind}). "
-        f"Triggering feature: {phi['triggered_feature']} = {phi['feature_value']} (baseline mean {phi['baseline_mean']}).",
+        f"Triggering feature: {phi['triggered_feature']} = {phi['feature_value']} "
+        + (f"(alarm threshold {phi['alarm_threshold']})." if "alarm_threshold" in phi
+           else f"(baseline mean {phi['baseline_mean']})."),
         f"2. STRUCTURAL CHANGE: {phi['changed_node_count']} nodes changed; flagged community size {phi['community_size']}.",
         f"3. AFFECTED DEVICES: {comp}.",
         f"4. HIGHEST-RISK DEVICES: {phi['top_betweenness_node']} ({phi['top_betweenness_group']}) has the highest "
@@ -107,14 +109,21 @@ def phi_numbers(phi) -> list[float]:
 
 def check(report: str, phi: dict) -> dict:
     allowed = phi_numbers(phi) + [1, 2, 3, 4, 5]  # section numbering
+    phi_ids = set(NODE_RE.findall(json.dumps(phi)))
+    phi_suffixes = {i.rsplit("-", 1)[1] for i in phi_ids}
     text = NODE_RE.sub(" ", report)  # device IDs are checked separately
+    # Abbreviated device IDs ("internal-008, `011`, `023`"): zero-padded or back-ticked
+    # three-digit tokens are treated as device-ID suffixes, not numeric claims.
+    short_ids = re.findall(r"`(\d{3})`|(?<![\d.,])(0\d{2})(?![\d.])", text)
+    short_ids = [a or b for a, b in short_ids]
+    text = re.sub(r"`\d{3}`|(?<![\d.,])0\d{2}(?![\d.])", " ", text)
     nums = [float(m.replace(",", "")) for m in NUM_RE.findall(text)]
     unsupported = [n for n in nums if not any(abs(n - a) <= max(0.01 * abs(a), 0.051) for a in allowed)]
     ids = set(NODE_RE.findall(report))
-    phi_ids = set(NODE_RE.findall(json.dumps(phi)))
     up = report.upper()
     return {"numbers": len(nums), "unsupported_numbers": len(unsupported), "unsupported_values": unsupported[:5],
-            "device_ids": len(ids), "unsupported_ids": len(ids - phi_ids),
+            "device_ids": len(ids) + len(short_ids),
+            "unsupported_ids": len(ids - phi_ids) + sum(1 for x in short_ids if x not in phi_suffixes),
             "all_sections": all(s in up for s in SECTIONS), "words": len(report.split())}
 
 

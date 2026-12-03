@@ -48,7 +48,7 @@ def simulation_figure(runs: Path, seed: int, out: Path):
     z = (dl - dl[:150].mean()) / dl[:150].std()
     s = d["structural_score_all"].astype(float).copy()
     s[:150] = np.nan  # the structural model is fitted on the calibration windows, not scored on them
-    fig, axes = plt.subplots(2, 1, figsize=(7.0, 3.6), sharex=True, gridspec_kw={"hspace": 0.18})
+    fig, axes = plt.subplots(2, 1, figsize=(7.0, 3.6), sharex=True, gridspec_kw={"hspace": 0.38})
     for ax in axes:
         for name, a, b in BLOCKS:
             ax.axvspan(a - 0.5, b + 0.5, color=SHADE, zorder=0, lw=0)
@@ -84,7 +84,7 @@ def unsw_figure(unsw: Path, out: Path):
     f = f.sort_values("original_window").reset_index(drop=True)
     x = np.arange(len(f))
     cal = f.index >= len(f) - 150
-    fig, axes = plt.subplots(2, 1, figsize=(7.0, 3.2), sharex=True, gridspec_kw={"hspace": 0.18})
+    fig, axes = plt.subplots(2, 1, figsize=(7.0, 3.2), sharex=True, gridspec_kw={"hspace": 0.38})
     for ax in axes:
         att = f.label.values == 1
         starts = np.where(np.diff(np.r_[0, att.astype(int)]) == 1)[0]

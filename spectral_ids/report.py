@@ -40,6 +40,9 @@ class DetectorAlarmInfo:
     triggered_feature: str
     feature_value: float
     baseline_mean: float
+    # "baseline_mean" for spectral features; "alarm_threshold" for the structural score,
+    # whose reference value is the alarm threshold tau, not a calibration mean.
+    reference_kind: str = "baseline_mean"
 
 
 def build_detector_alarm_infos(
@@ -80,6 +83,7 @@ def build_detector_alarm_info(
             triggered_feature="structural_residual_score",
             feature_value=detector_result.structural_score,
             baseline_mean=STRUCTURAL_SCORE_THRESHOLD,
+            reference_kind="alarm_threshold",
         )
     if not triggered_features:
         raise ValueError("detector_result does not contain any triggered features")
@@ -180,16 +184,29 @@ def build_findings_dict(
         "unknown",
     )
 
-    return {
+    findings: dict[str, object] = {
         "window": detector_info.window,
         "detection_method": _detection_method(detector_info),
         "triggered_feature": detector_info.triggered_feature,
         "feature_value": round(detector_info.feature_value, 1),
-        "baseline_mean": round(detector_info.baseline_mean, 1),
-        "deviation_ratio": round(deviation_ratio, 1),
-        "community_size": len(loc_result.flagged_community),
-        "community_composition": composition,
-        "modularity": round(loc_result.modularity, 3),
+    }
+    if detector_info.reference_kind == "alarm_threshold":
+        findings["alarm_threshold"] = round(detector_info.baseline_mean, 1)
+        findings["score_to_threshold_ratio"] = round(deviation_ratio, 1)
+    else:
+        findings["baseline_mean"] = round(detector_info.baseline_mean, 1)
+        findings["deviation_ratio"] = round(deviation_ratio, 1)
+    # Residual-edge localization does not run Louvain, so modularity is reported only
+    # when the Fiedler-Louvain fallback produced the flagged community.
+    residual = bool(loc_result.edge_scores)
+    findings["localization_method"] = (
+        "structural residual edges" if residual else "Fiedler sign change + Louvain communities"
+    )
+    findings["community_size"] = len(loc_result.flagged_community)
+    findings["community_composition"] = composition
+    if not residual:
+        findings["modularity"] = round(loc_result.modularity, 3)
+    return findings | {
         "changed_node_count": len(loc_result.changed_nodes),
         "top_betweenness_node": rank_result.top_betweenness_node,
         "top_betweenness_group": top_betweenness_group,
